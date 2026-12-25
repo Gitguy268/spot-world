@@ -1,0 +1,7 @@
+# Spot's World
+
+> One 3D home for the games of Spot, a black labrador. Walk him from room to room; each room opens a game. Trophies from all games earn biscuits, which buy things for the house.
+
+- Play: https://gitguy268.github.io/spot-world/
+- Source (MIT): https://github.com/Gitguy268/spot-world
+- Games: spot-light-hd, spot-light, spot-fetch, spot-snake, spot-apporteren, spot-says, spot-screensaver, cozy-christmas-lab and spot-moodboard, each at https://gitguy268.github.io/<name>/

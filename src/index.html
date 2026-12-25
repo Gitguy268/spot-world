@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT. Copyright (c) 2026 Lucas Van De Weerd. See LICENSE. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spot's World</title>
+<meta name="description" content="One 3D home for all the games of Spot the black lab. Walk him from room to room, play, and earn biscuits for his house.">
+<meta property="og:title" content="Spot's World">
+<meta property="og:description" content="One 3D home where the Spot games are rooms with shared progress.">
+<meta property="og:image" content="https://gitguy268.github.io/spot-world/screenshot.jpg">
+<meta name="theme-color" content="#14110e">
+<link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml">
+<link rel="icon" href="%BASE_URL%favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lilita+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="Spot's house. Walk with the arrow keys or WASD. The Rooms button lists every game."></canvas>
+
+<header>
+  <h1>Spot's World</h1>
+  <nav>
+    <button class="btn" data-open="rooms">Rooms</button>
+    <button class="btn" data-open="trophies">Trophies <b id="nTrophies"></b></button>
+    <button class="btn brass" data-open="shop"><span id="nBiscuits">0</span> biscuits</button>
+  </nav>
+</header>
+
+<p id="notice" class="glass" hidden>Trophies only count on the live site. <a href="https://gitguy268.github.io/spot-world/">Open Spot's World there</a></p>
+<p id="hint" class="glass">Walk Spot with WASD or the arrow keys, or hold the mouse or a finger where he should go. Step into a ring to play.</p>
+<button id="enter" class="btn primary" hidden></button>
+<div id="toast" class="glass" role="status" aria-live="polite"></div>
+
+<dialog id="rooms" class="glass" aria-labelledby="h-rooms">
+  <form method="dialog"><h2 id="h-rooms">Rooms</h2><button class="btn">Close</button></form>
+  <p id="nogl" hidden>This browser can't draw the 3D house, but every room still opens from here.</p>
+  <ul id="roomList" class="list"></ul>
+</dialog>
+<dialog id="trophies" class="glass" aria-labelledby="h-trophies">
+  <form method="dialog"><h2 id="h-trophies">Trophies</h2><button class="btn">Close</button></form>
+  <p>Every trophy pays 10 biscuits. Scores you already had count too.</p>
+  <div id="trophyList"></div>
+</dialog>
+<dialog id="shop" class="glass" aria-labelledby="h-shop">
+  <form method="dialog"><h2 id="h-shop">For Spot's house</h2><button class="btn">Close</button></form>
+  <p>You have <b id="shopBiscuits"></b> biscuits.</p>
+  <ul id="shopList" class="list"></ul>
+</dialog>
+
+<section id="play" hidden aria-label="Game">
+  <div id="bar"><button id="home" class="btn primary">Back home</button><b id="gameName"></b></div>
+  <div id="stage"><p>Opening the door…</p></div>
+</section>
+<script type="module" src="./main.js"></script>
+</body>
+</html>

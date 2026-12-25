@@ -1,0 +1,12 @@
+Spot's World is MIT licensed, see LICENSE. That covers everything in this repository.
+
+Third-party parts keep their own licences:
+- three.js 0.187 and its examples (RoomEnvironment, RoundedBoxGeometry), bundled into the build:
+  MIT, Copyright 2010-2026 three.js authors.
+- Fonts Atkinson Hyperlegible and Lilita One, loaded from Google Fonts: SIL Open Font License 1.1.
+- Vite (build only) and Playwright (tests only) are not shipped: MIT and Apache-2.0.
+
+Spot's model, his fur, the furniture and the painted textures come from Spot-light HD
+(github.com/Gitguy268/spot-light-hd), by the same author, MIT.
+
+The games open from their own sites and are not part of this repository. Each has its own licence.
