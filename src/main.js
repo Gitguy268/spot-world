@@ -27,7 +27,7 @@ function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.ad
 function checkTrophies() {
   const fresh = collect(save, readGames(storage));
   if (fresh.length) {
-    toast(`${fresh.length === 1 ? `Trophy: ${fresh[0].name}` : `${fresh.length} new trophies`}. ${fresh.length * PAY} biscuits for Spot!`);
+    toast(`${fresh.length === 1 ? `Trophy won: “${fresh[0].name}”` : `${fresh.length} new trophies:`} ${fresh.length * PAY} biscuits for Spot.`);
     house?.rebuild();
   }
   store(save, storage);
